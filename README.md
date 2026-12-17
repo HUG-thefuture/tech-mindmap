@@ -5,7 +5,8 @@
 
 ## ✨ 在线看
 
-- **交互版（推荐）**：克隆后直接双击 `mindmap.html`，或 GitHub Pages 查看
+- **交互版（推荐）** 👉 https://hug-thefuture.github.io/tech-mindmap/mindmap.html
+- **仓库主页**：https://github.com/HUG-thefuture/tech-mindmap
 - **Markdown 版**：`mindmap.md`（可离线/打印/复制）
 
 ## 🎨 它长什么样
